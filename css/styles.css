@@ -1,0 +1,77 @@
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 50px;
+  color: #333;
+}
+
+.content-border {
+  border: 2px solid black;
+  padding: 30px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.header img {
+  width: 150px;        /* atur lebar */
+    height: 200px;       /* atur tinggi */
+    object-fit: cover;   /* biar gambar proporsional, isi kotak */
+    border: 2px solid black; /* kasih border */
+    border-radius: 5px;  /* bisa bulatkan sudut */
+}
+
+.header-info h1 {
+  margin: 0 0 10px;
+  font-size: 24px;
+  text-transform: uppercase;
+  color: #002060;
+}
+
+.header-info p {
+  margin: 4px 0;
+}
+
+.header-info a {
+  color: #0066cc;
+  text-decoration: none;
+}
+
+.header-info a:hover {
+  text-decoration: underline;
+}
+
+.line {
+  margin: 20px 0;
+  border: none;
+  height: 2px;
+  background-color: #333;
+}
+
+h2 {
+  color: #002060;
+  font-size: 18px;
+  margin-top: 25px;
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 5px;
+}
+
+.job {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.job-info {
+  width: 75%;
+}
+
+.job-date {
+  width: 20%;
+  font-weight: bold;
+  text-align: right;
+  padding: 5px;
+}
