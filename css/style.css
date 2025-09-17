@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background: skyblue;
+  padding: 20px;
+  text-align: center;
+  font-size: large;
+  font-weight: bold;
+}
+
+.sub-header {
+  background: #d3d3d3;
+  padding: 10px;
+  text-align: center;
+}
+
+.sub-header a {
+  text-decoration: none;
+  margin: 0 10px;
+  color: purple;
+  font-weight: bold;
+}
+
+/* Main container */
+.container {
+  display: grid;
+  grid-template-columns: 20% 1fr 20%;
+  gap: 15px;
+  max-width: 95%;
+  margin: 20px auto;
+}
+
+.sidebar-left {
+  background: #f9f9f9;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.sidebar-right {
+  background: #f9f9f9;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+  margin: auto;
+}
+
+fieldset {
+  border: 1px solid gray;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+legend {
+  font-weight: bold;
+}
+
+/* Konten utama */
+.content {
+  background: #fff;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.profile-img {
+  display: block;
+  object-fit: cover;
+  margin: 0 auto 15px auto;
+  width: 150px;
+  height: 200px;
+  border-radius: 8px;
+  border: 2px solid black;
+}
+
+.content h3 {
+  margin-top: 10px;
+  font-size: 20px;
+  text-align: left;
+}
+
+.content p {
+  text-align: left;
+  margin: 5px 0;
+}
+
+hr {
+  margin: 20px 0;
+}
+
+.content h3:nth-of-type(2) {
+  text-align: center;
+  font-weight: bold;
+  font-size: 18px;
+  color: #222;
+}
+
+/* Footer */
+footer {
+  background: skyblue;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.profile-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.profile-info {
+  text-align: left;
+  max-width: 400px;
+}
+
+.profile-info h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
